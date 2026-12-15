@@ -1,0 +1,24 @@
+{
+  "name": "MedMastery OS",
+  "short_name": "MedMastery",
+  "description": "Sistema personal de estudio médico, simulación clínica y repaso espaciado.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6d28d9",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%236d28d9'/%3E%3Ccircle cx='96' cy='96' r='54' fill='%23ffffff'/%3E%3Cpath d='M96 64v64M64 96h64' stroke='%236d28d9' stroke-width='14' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%236d28d9'/%3E%3Ccircle cx='256' cy='256' r='144' fill='%23ffffff'/%3E%3Cpath d='M256 172v168M172 256h168' stroke='%236d28d9' stroke-width='36' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

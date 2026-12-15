@@ -1,4 +1,6 @@
 <!DOCTYPE html>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#6d28d9">
 <html lang="es"><head><meta charset="utf-8"><title>MedMastery OS</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Pacifico&display=swap" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -489,4 +491,11 @@ modal('Respaldo exportado',[{t:'msg',l:'Si el archivo no se descargó, copia est
 function impo(i){const f=i.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result);if(!Array.isArray(j.subs))throw 0;S=Object.assign({todos:[],evs:[],err:[],pomo:{n:0,d:'',m:0},cur:'',game:defG()},j);/* [MEDMASTERY_V2] */fixS();save();toast('Respaldo importado');render()}catch(e){toast('Archivo no válido')}i.value=''};r.readAsText(f)}
 ['todos','evs','err'].forEach(k=>{if(!S[k])S[k]=[]});S.game=Object.assign(defG(),S.game||{});/* [MEDMASTERY_V2] */fixS();if(!S.pomo)S.pomo={n:0,d:'',m:0};
 render();
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+</script>
 </script></body></html>
